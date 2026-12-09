@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "connor.spotify",
+  "name": "Spotify",
+  "version": "1.0.0",
+  "author": "Connor Hart",
+  "description": "Spotify now-playing in the bar: track, progress, and transport controls",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Spotify",
+    "description": "Spotify now-playing with progress and playback controls",
+    "category": "Media",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
